@@ -1,0 +1,25 @@
+{
+  "name": "@tobeytg/web",
+  "version": "1.0.0",
+  "description": "Loopstack tools for fetching HTML content and converting to Markdown using Puppeteer and Turndown",
+  "main": "src/index.ts",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [
+    "loopstack",
+    "tool",
+    "html",
+    "puppeteer",
+    "scraping",
+    "web",
+    "markdown",
+    "turndown"
+  ],
+  "dependencies": {
+    "puppeteer": "^24.32.0",
+    "turndown": "^7.2.2"
+  },
+  "author": "Tobias Blättermann",
+  "license": "MIT"
+}
